@@ -1,0 +1,33 @@
+a,b,regime,wis_diff,lo,hi
+hybrid_ode/raw,latent_ode/raw,COVID-disrupted,0.018,0.0035,0.036
+hybrid_ode/raw,latent_ode/raw,post-COVID,-0.0039,-0.0143,0.0057
+hybrid_ode/raw,latent_ode/raw,pre-COVID,0.0035,-0.0061,0.0146
+hybrid_ode/raw,latent_ode/raw,all test,0.0053,-0.0031,0.0144
+hybrid_ode/raw,seasonal_ar/raw,COVID-disrupted,0.0375,-0.0228,0.1051
+hybrid_ode/raw,seasonal_ar/raw,post-COVID,-0.1349,-0.2018,-0.071
+hybrid_ode/raw,seasonal_ar/raw,pre-COVID,-0.0654,-0.0978,-0.0352
+hybrid_ode/raw,seasonal_ar/raw,all test,-0.0616,-0.108,-0.0137
+hybrid_ode/raw,persistence/raw,COVID-disrupted,0.0545,-0.0676,0.1589
+hybrid_ode/raw,persistence/raw,post-COVID,-0.186,-0.2666,-0.118
+hybrid_ode/raw,persistence/raw,pre-COVID,-0.1218,-0.207,-0.0313
+hybrid_ode/raw,persistence/raw,all test,-0.0878,-0.1562,-0.0211
+hybrid_ode/raw,seir_ar/raw,COVID-disrupted,0.0008,-0.0663,0.0775
+hybrid_ode/raw,seir_ar/raw,post-COVID,-0.1302,-0.1943,-0.0709
+hybrid_ode/raw,seir_ar/raw,pre-COVID,-0.1381,-0.1888,-0.0885
+hybrid_ode/raw,seir_ar/raw,all test,-0.0821,-0.1275,-0.0356
+hybrid_ode/split,hybrid_ode/raw,COVID-disrupted,0.004,0.0009,0.0078
+hybrid_ode/split,hybrid_ode/raw,post-COVID,-0.001,-0.0023,0.0006
+hybrid_ode/split,hybrid_ode/raw,pre-COVID,-0.0014,-0.0026,0.0001
+hybrid_ode/split,hybrid_ode/raw,all test,0.0009,-0.0007,0.0026
+hybrid_ode/aci,hybrid_ode/raw,COVID-disrupted,-0.0122,-0.0279,0.0013
+hybrid_ode/aci,hybrid_ode/raw,post-COVID,0.0133,-0.0006,0.0262
+hybrid_ode/aci,hybrid_ode/raw,pre-COVID,-0.0033,-0.0065,-0.0013
+hybrid_ode/aci,hybrid_ode/raw,all test,0.0017,-0.0073,0.0106
+hybrid_ode/tracker,hybrid_ode/raw,COVID-disrupted,-0.0056,-0.0113,-0.0005
+hybrid_ode/tracker,hybrid_ode/raw,post-COVID,-0.0,-0.0075,0.0057
+hybrid_ode/tracker,hybrid_ode/raw,pre-COVID,-0.003,-0.0046,-0.0017
+hybrid_ode/tracker,hybrid_ode/raw,all test,-0.0025,-0.0064,0.0009
+hybrid_ode_retrained/raw,hybrid_ode/raw,COVID-disrupted,-0.0638,-0.1086,-0.0261
+hybrid_ode_retrained/raw,hybrid_ode/raw,post-COVID,0.0072,-0.0227,0.0448
+hybrid_ode_retrained/raw,hybrid_ode/raw,pre-COVID,-0.0104,-0.025,-0.0001
+hybrid_ode_retrained/raw,hybrid_ode/raw,all test,-0.0216,-0.0464,0.0045

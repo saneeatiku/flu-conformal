@@ -1,0 +1,7 @@
+model,inputs,n,wis,cov50,cov90
+persistence,final,190,0.6338,0.4434,0.8829
+persistence,as_released,190,0.6724,0.3882,0.8737
+seasonal_ar,final,190,0.5159,0.4803,0.8816
+seasonal_ar,as_released,190,0.5273,0.4763,0.8829
+hybrid_ode,final,190,0.4213,0.4737,0.9066
+hybrid_ode,as_released,190,0.4221,0.4737,0.9039

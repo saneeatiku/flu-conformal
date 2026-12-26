@@ -1,0 +1,17 @@
+model,method,step,saturated
+climatology,aci,0.2,0.23811044327573253
+climatology,tracker,0.2,0.0
+hybrid_ode,aci,0.01,0.008408464813423491
+hybrid_ode,tracker,0.005,0.0
+hybrid_ode_retrained,aci,0.01,0.006323566240921613
+hybrid_ode_retrained,tracker,0.005,0.0
+latent_ode,aci,0.005,0.002560731279739544
+latent_ode,tracker,0.005,0.0
+persistence,aci,0.005,0.0020348109191084397
+persistence,tracker,0.005,0.0
+seasonal_ar,aci,0.005,0.005490859003255698
+seasonal_ar,tracker,0.005,0.0
+seir,aci,0.005,0.004038317054845981
+seir,tracker,0.005,0.0
+seir_ar,aci,0.005,0.002429251189581768
+seir_ar,tracker,0.005,0.0
